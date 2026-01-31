@@ -59,7 +59,9 @@ const PortfolioCard = ({ item, index }: { item: typeof portfolioItems[0]; index:
       transition={{ duration: 0.5, delay: index * 0.1 }}
       className={`group ${item.span}`}
     >
-      <div className="glass-card h-full p-8 hover:border-primary/50 transition-all duration-500 cursor-pointer group-hover:translate-y-[-4px]">
+      <div className="h-full p-8 rounded-2xl bg-white/5 backdrop-blur-md border border-white/10 
+                    hover:bg-white/10 hover:border-primary/50 transition-all duration-500
+                    shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] cursor-pointer group-hover:translate-y-[-4px]">
         {/* Icon badge */}
         <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-primary/10 border border-primary/30 mb-6 group-hover:neon-glow transition-all duration-500">
           <Icon className="w-5 h-5 text-primary" />

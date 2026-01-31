@@ -16,7 +16,7 @@ const Timeline = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-4xl font-serif font-bold text-center mb-16 text-foreground"
+          className="text-4xl md:text-5xl font-serif font-bold text-center mb-16 text-white"
         >
           My Journey
         </motion.h2>
